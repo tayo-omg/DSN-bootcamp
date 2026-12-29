@@ -226,6 +226,6 @@ The modelling process focused on maintaining consistency between training and te
 
 ## Author
 
-**Gideon Adedayo**
+**Omotayo Kolawole **
 
 DSN Bootcamp Qualification Hackathon 2026 — ML Track
